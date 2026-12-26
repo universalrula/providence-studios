@@ -1,0 +1,36 @@
+name: Unpack portfolio
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and unpack release zip
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eux
+          gh release download deploy-v1 --pattern '*.zip' --dir /tmp/pkg
+          mkdir -p /tmp/site
+          unzip -q /tmp/pkg/*.zip -d /tmp/site
+          rm -rf /tmp/site/__MACOSX
+          find /tmp/site -maxdepth 3 | head -n 200
+          if [ -f /tmp/site/index.html ]; then
+            src=/tmp/site
+          else
+            idx=$(find /tmp/site -maxdepth 4 -name index.html | head -n 1)
+            test -n "$idx"
+            src=$(dirname "$idx")
+          fi
+          echo "Site source: $src"
+          cp -a "$src"/. ./
+          rm -rf ./__MACOSX
+          ls -la
+          test -f ./index.html
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Deploy Providence portfolio site" || echo "No changes"
+          git push
