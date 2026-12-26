@@ -1,2 +1,2 @@
-# providence-studios
-Providence Studios portfolio website
+# Providence Studios Portfolio
+Static GitHub Pages deploy package. Videos separate assets, lazy preload=none.
