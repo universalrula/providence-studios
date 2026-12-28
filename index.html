@@ -339,7 +339,7 @@ var PROJECTS=[
 {t:"Fanta",cat:"Beverage Spec Ads",label:"Spec ad",dur:"0:30",poster:"assets/posters/fanta.jpg",video:"assets/videos/fanta.mp4",note:"Roadside colour, sunlit fizz.",accent:"#ff7a00"},
 
 {t:"Overtime",cat:"Short Films",label:"Short film",dur:"1:29",poster:"assets/posters/overtime.jpg",video:"assets/videos/overtime.mp4",note:"Dread, held across every scene.",accent:"#ffa03c"},
-{t:"Nigeria 2034",cat:"Short Films",label:"Short film",dur:"2:18",poster:"assets/posters/walkingdead.jpg",video:"assets/videos/walkingdead.mp4",note:"Post-apocalypse survival horror.",accent:"#9aa653"},{t:"Sosa",cat:"Beverage Spec Ads",label:"Spec ad",dur:"0:25",poster:"assets/posters/sosa.jpg",video:"assets/videos/sosa.mp4",note:"Match-point refreshment on court.",accent:"#ff6b4a"},];
+{t:"Nigeria 2034",cat:"Short Films",label:"Series pilot",dur:"2:18",poster:"assets/posters/walkingdead.jpg",video:"assets/videos/walkingdead.mp4",note:"A zombie series begins.",accent:"#9aa653"},{t:"Sosa",cat:"Beverage Spec Ads",label:"Spec ad",dur:"0:25",poster:"assets/posters/sosa.jpg",video:"assets/videos/sosa.mp4",note:"Match-point refreshment on court.",accent:"#ff6b4a"},];
 
 var deck=document.getElementById("deck"),catsEl=document.getElementById("cats");
 var activeCat="Beverage Spec Ads",visible=[];
@@ -478,7 +478,7 @@ function showPlayer(i){
  var p=visible[playerIndex];
  document.getElementById("playerKicker").textContent=p.label+" · "+p.dur+" · "+pad(playerIndex+1)+" / "+pad(visible.length);
  document.getElementById("playerTitle").textContent=p.t;
- var kind=/spec/i.test(p.label)?"spec ad":"short film";
+ var kind=p.label.toLowerCase();
  document.getElementById("playerCta").href=wa("Hi Clement, I just watched your "+p.t+" "+kind+" on your portfolio and I want to start a project. My product is: . It will run on: . My deadline is: .");
  document.getElementById("playerPrev").disabled=playerIndex<=0;
  document.getElementById("playerNext").disabled=playerIndex>=visible.length-1;
