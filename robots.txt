@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://universalrula.github.io/providence-studios/sitemap.xml
