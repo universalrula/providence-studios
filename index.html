@@ -169,10 +169,10 @@ nav.tabs button.on{color:var(--cream)}nav.tabs button.on:before{content:"";posit
 <section class="panel" id="panel-services">
  <div class="svc-head"><div>
   <p class="eyebrow">Services</p><h2>What I make</h2>
-  <p class="lede">Beverage and product ads. Short-form brand reels. One message starts it.</p>
+  <p class="lede">Beverage and product ads. Short-form brand reels. Brand mini-series. One message starts it.</p>
  </div></div>
  <div class="svc-deck" id="svcDeck" tabindex="0" aria-label="Services — swipe sideways or use arrow keys to browse"></div>
- <div class="deck-foot"><span id="svcCounter">01 / 05</span><div class="dots" id="svcDots"></div><span class="arrows"><button class="arrow" id="svcPrev" aria-label="Previous service">←</button><button class="arrow" id="svcNext" aria-label="Next service">→</button></span><span>Swipe →</span></div>
+ <div class="deck-foot"><span id="svcCounter">01 / 03</span><div class="dots" id="svcDots"></div><span class="arrows"><button class="arrow" id="svcPrev" aria-label="Previous service">←</button><button class="arrow" id="svcNext" aria-label="Next service">→</button></span><span>Swipe →</span></div>
  <p class="svc-trust"><b>You approve concept, storyboard and key frames before production.</b> Written quote, delivery date and revision rounds agreed before work starts.</p>
 </section>
 
@@ -336,11 +336,7 @@ function observeCtas(){
 renderCats();renderDeck();
 
 var SERVICES=[
-{n:"01 · Cinematic Beverage Ad",h:"Your drink deserves more than a pack shot.",p:"A cinematic film built around your real product — pack, logo and colours locked from your files, approved by you before production. Directed like a Hollywood movie, so viewers crave it.",items:["Hero film","Social cutdowns","Sound & captions"],msg:"Hi Clement, I want to start now: a cinematic beverage ad for our drink. Brand/product: . Placements: . Deadline: ."},
-{n:"02 · Your Own Mini-Series",h:"Want people to always remember your brand?",p:"Your own animated mini-series centred on your brand — a world and characters your audience keeps watching, shares, and comes back for. Every episode ends with your product in their head.",items:["Pilot episode","Locked characters & world","Episode roadmap"],msg:"Hi Clement, I want to start now: our own mini-series centred around our brand. Brand: . Audience: . Deadline: ."},
-{n:"03 · Product Launch Film",h:"Launching something new?",p:"A launch film that introduces your product with a story, not a spec sheet — teaser, reveal and hero shots sequenced to make release day feel big, premium and worth sharing.",items:["Teaser","Hero film","Launch cutdowns"],msg:"Hi Clement, I want to start now: a product launch film. Product: . Launch date: . Placements: ."},
-{n:"04 · Social Ad Pack",h:"Your feed goes quiet between campaigns?",p:"A pack of short vertical films for Reels, TikTok and Shorts — one product, several hooks, fresh seasonal moments, so your brand stays seen every week while competitors keep posting.",items:["Vertical films","Hooks & variants","Captions burned in"],msg:"Hi Clement, I want to start now: a social ad pack. Brand/product: . Placements: . Deadline: ."},
-{n:"05 · Brand Story Film",h:"People know your product, not your story?",p:"A short brand film that shows why your company exists — founder, heritage or anniversary — the reason customers choose you over cheaper rivals, directed like a Hollywood movie.",items:["Story & script","Hero film","Cutdowns"],msg:"Hi Clement, I want to start now: a brand story film. Brand: . Story idea: . Deadline: ."}];
+{n:"01 · Cinematic Beverage & Product Ads",h:"Your product, the hero of the film.",p:"Real camera language — the bottle, the pour, the first sip. Directed, not generated.",items:["Concept, storyboard and key frames approved first","Product and label stay true","15–60s hero cut + social cuts"],msg:"Hi Clement, I want a cinematic beverage / product ad. My product is: "}, {n:"02 · Short-Form Brand Reels",h:"A director’s eye, in vertical.",p:"Hook in the first second, payoff in the last — product and label true in every frame.",items:["9:16 captioned sound-aware","Concept and key frames approved first","Single reels or monthly batches"],msg:"Hi Clement, I want a short-form brand reel. My brand/product is: "}, {n:"03 · Brand Mini-Series",h:"A story people come back for.",p:"Episodic stories built around your brand’s world — characters, cliffhangers, a cast and setting your audience returns to. Concept, storyboard and key frames approved before production.",items:["Series concept and episode arc first","Consistent cast, world and product","Built for return viewing, not one-off views"],msg:"Hi Clement, I want a brand mini-series. My brand is: "}];
 var svcDeck=document.getElementById("svcDeck");
 SERVICES.forEach(function(s){
  var d=document.createElement("article");d.className="svc";
@@ -370,7 +366,7 @@ var QA=[
 ["Do I need to ship my product?","No. Nothing is shipped. Send clear photos or pack artwork of your product and label, and the film is directed and delivered remotely."],
 ["Who is Clement Udie-anah?","Clement Udie-anah is an AI video director at Providence Studios, based in Warri, Nigeria (WAT) and working remotely worldwide. He directs cinematic beverage and product ads and short-form brand reels — your product, directed like a Hollywood movie."],
 ["What services does Providence Studios offer?","Cinematic beverage and product ads, short-form brand reels and mini-series. You approve concept, storyboard and key frames before production, with a fixed quote and delivery date in writing before work starts."],
-["What does it cost?","A paid pilot ad is $150, a short-form brand reel is $75, and a mini-series starts at $1,000. Scope, fixed quote and delivery date are confirmed in writing before work starts."],
+["What does it cost?","A paid pilot ad is from $150. A short-form reel is from $75. A monthly retainer is $1,000 for up to 12 shorts. Brand mini-series are quoted per scope — episodes, length and production complexity agreed before a fixed quote. Retainer does not include a mini-series. 50% upfront, balance on delivery; quote and delivery date in writing before work starts."],
 ["What is your process?","Brief, concept and script, storyboard and key stills you approve, then generation, edit, sound and captions, your review, final delivery. Nothing moves into video generation until you approve the look in stills."],
 ["How do you keep our product, label and logo accurate?","Your real pack, logo and brand files are the reference. I lock product and location references before generation, composite exact logo and text in the edit where needed, and check every frame. If a shot cannot hold the product accurately, it does not ship."],
 ["Can you make a mini-series?","Yes. Providence Studios directs branded mini-series as well as single ads and reels, with concept, storyboard and key frames approved before production. Mini-series start at $1,000."],
